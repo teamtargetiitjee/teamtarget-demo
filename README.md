@@ -1,3 +1,3 @@
 # teamtarget-demo
 This is my first Git Repository
-Author - Mohit
+Author - Mohit P.
